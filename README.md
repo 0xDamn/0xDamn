@@ -1,4 +1,4 @@
-### Hi I'm Taltorzy👋
+### Hi I'm Adrian
 For more info about me, please see https://0xdamn.github.io/0xDamn
 
 <!--
