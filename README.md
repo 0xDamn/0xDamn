@@ -1,6 +1,8 @@
-### Hi I'm Adrian
-https://0xdamn.github.io/0xDamn
-reach me: taltorzy@hotmail.com
+### Hi I'm Adrian 
+
+Focus on the observability and measurability of network services.
+
+ - Contact: taltorzy@hotmail.com
 
 <!--
 **0xDamn/0xDamn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
