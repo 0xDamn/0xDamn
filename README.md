@@ -1,5 +1,6 @@
 ### Hi I'm Adrian
-For more info about me, please see https://0xdamn.github.io/0xDamn
+https://0xdamn.github.io/0xDamn
+reach me: taltorzy@hotmail.com
 
 <!--
 **0xDamn/0xDamn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
