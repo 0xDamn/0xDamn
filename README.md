@@ -1,8 +1,9 @@
 ### Hi I'm Adrian 
 
-Focus on the observability and measurability of network services.
+Focus on the observability and measurability of computer network.
 
  - Contact: taltorzy@hotmail.com
+ - More at https://0xdamn.com/
 
 <!--
 **0xDamn/0xDamn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
